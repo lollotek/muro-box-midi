@@ -1,0 +1,7 @@
+name = "murobox-cors-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+MUROBOX_API_BASE = "https://api.murobox.com/muro_api/v1"
+ALLOWED_ORIGIN = "*"

@@ -1,0 +1,38 @@
+# Python environments & caches
+.venv/
+venv/
+pipeline/.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Web / Cloudflare Worker
+node_modules/
+web/dist/
+worker/.wrangler/
+worker/dist/
+*.tsbuildinfo
+
+# Local media, generated outputs & heavy audio stems
+pipeline/files/
+output/
+*.mp4
+*.mp3
+*.wav
+*.flac
+
+# Secrets & local environment config
+.env
+.env.*
+.dev.vars
+*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
